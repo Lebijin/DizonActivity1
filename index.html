@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio / Gallery</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* --- Basic styling to match the screenshot --- */
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:#fff; color:#222; }
+    .topbar { background:#1e8a3f; color:#fff; padding:10px 0; }
+    .avatar { width:40px; height:40px; border-radius:50%; object-fit:cover; border:3px solid #fff; }
+    .hero { width:100%; height:380px; object-fit:cover; border:6px solid #fafafa; border-radius:2px; }
+    .gallery-title { margin-top:30px; margin-bottom:20px; }
+    .card-img-top { height:150px; object-fit:cover; }
+    .section-gap { padding:40px 0; }
+    .videos iframe { width:100%; height:320px; }
+    .accordion-button::after { filter:grayscale(1); }
+    footer { background:#eef6f6; padding:30px 0; margin-top:40px; }
+    .footer-links a { color:#2b6b5a; text-decoration:none; display:block; margin-bottom:6px; }
+    @media (max-width:768px){ .hero { height:200px; } .videos iframe{ height:220px; } }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVBAR -->
+  <div class="topbar">
+    <div class="container d-flex align-items-center">
+      <img class="avatar me-3" src="https://images.unsplash.com/photo-1573497019414-6d2f657f2b41?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b1a1e1bd66b7f6f1f35f7c2d5b8a9f2" alt="avatar">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <div class="container-fluid p-0">
+          <a class="navbar-brand text-white pe-3" href="#">AkiGallery</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navmenu">
+            <ul class="navbar-nav ms-3">
+              <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link text-white" href="#gallery">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link text-white" href="#products">Products</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HERO / BANNER -->
+  <div class="container mt-4">
+    <img class="hero" src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?q=80&w=2000&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f3f2b6e0b64a8d8b3a5f2a7b1e6c1c0" alt="hero image">
+  </div>
+
+  <!-- GALLERY CARDS -->
+  <!-- GALLERY CARDS -->
+<div id="gallery" class="container section-gap text-center">
+  <h3 class="gallery-title">Gallery</h3>
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" 
+             class="card-img-top" alt="art1">
+        <div class="card-body text-center">
+          <h5 class="card-title">Abstract Splash</h5>
+          <p class="card-text small">Vibrant strokes and explosions of color.</p>
+          <a class="btn btn-success btn-sm">Click Here</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" 
+             class="card-img-top" alt="art2">
+        <div class="card-body text-center">
+          <h5 class="card-title">Colorful Patterns</h5>
+          <p class="card-text small">A playful mix of shapes and textures.</p>
+          <a class="btn btn-success btn-sm">Click Here</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm">
+        <img src="https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" 
+             class="card-img-top" alt="art3">
+        <div class="card-body text-center">
+          <h5 class="card-title">Liquid Motion</h5>
+          <p class="card-text small">Fluid color movement and reflections.</p>
+          <a class="btn btn-success btn-sm">Click Here</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+  <!-- VIDEOS SECTION -->
+  <div class="container section-gap videos">
+    <h3 class="text-center mb-3">Videos</h3>
+    <div class="row justify-content-center">
+      <div class="col-md-8 mb-3">
+        <!-- replace the src with your desired youtube video -->
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/7wtfhZwyrcc" title="YouTube video" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="col-md-8">
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/8UVNT4wvIGY" title="YouTube video" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ / ACCORDION -->
+  <div class="container section-gap">
+    <h3 class="text-center mb-4">Frequently ask Question</h3>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+            Accordion Item #1
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Answer for item #1. Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+            Accordion Item #2
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Answer for item #2. Excepteur sint occaecat cupidatat non proident.</div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+            Accordion Item #3
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Answer for item #3. Sunt in culpa qui officia deserunt mollit anim id est laborum.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row mb-3">
+        <div class="col-12 text-center">Get connected with us on social networks:</div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-4">
+          <h6>COMPANY NAME</h6>
+          <p>Here you can use rows and columns to organize your footer content. Lorem ipsum dolor sit amet.</p>
+        </div>
+
+        <div class="col-md-2 footer-links">
+          <h6>PRODUCTS</h6>
+          <a href="#">Angular</a>
+          <a href="#">React</a>
+          <a href="#">Vue</a>
+          <a href="#">Laravel</a>
+        </div>
+
+        <div class="col-md-3 footer-links">
+          <h6>USEFUL LINKS</h6>
+          <a href="#">Pricing</a>
+          <a href="#">Settings</a>
+          <a href="#">Orders</a>
+          <a href="#">Help</a>
+        </div>
+
+        <div class="col-md-3">
+          <h6>CONTACT</h6>
+          <p>New York, NY 10012, US<br>info@example.com<br>+ 01 234 567 88</p>
+        </div>
+      </div>
+
+      <div class="row mt-3">
+        <div class="col-12 text-center small">© 2025 Copyright: <a href="https://ariesmolinar.com" target="_blank">ariesmolinar.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
